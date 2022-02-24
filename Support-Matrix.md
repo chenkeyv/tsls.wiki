@@ -9,6 +9,5 @@
 |       cpp       |   ✓    |   ✓    |
 |     python      |   ✓    |   ✓    |
 |       go        |   ✓    |   ✓    |
-|      jsdoc      |   ✓    |   .    |
 |      glsl       |   ✓    |   ✓    |
 |   typescript    |   ✓    |   ✓    |
