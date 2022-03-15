@@ -1,6 +1,6 @@
-|    Language     | Parser | locals |
-| :-------------: | :----: | :----: |
-|        c        |   ✓    |   ✓    |
+|    Language     | Parser | locals | children |
+| :-------------: | :----: | :----: | :----: |
+|        c        |   ✓    |   ✓    |✓|
 |      cuda       |   ✓    |   ✓    |
 |     kotlin      |   ✓    |   ✓    |
 |   javascript    |   ✓    |   ✓    |
